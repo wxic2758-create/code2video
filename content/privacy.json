@@ -1,0 +1,74 @@
+{
+  "title": "Code2video Privacy",
+  "description": "See what stays in your browser and how Code2video handles usage counts, account details and payment records.",
+  "h1": "Privacy",
+  "heroText": "Your pasted code is rendered in your browser and is not uploaded.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "local",
+      "title": "Code and clips",
+      "body": "We do not execute your source or receive your preview or video. Closing the clip maker ends your editing session; downloaded files remain yours to manage.",
+      "items": [
+        {
+          "title": "Returning from checkout",
+          "body": "Before you leave for checkout, we keep your draft and export choice on your device so you can resume when you return."
+        },
+        {
+          "title": "Reusable presets",
+          "body": "You manage preset files yourself by saving and reopening them on your device."
+        }
+      ]
+    },
+    {
+      "id": "counts",
+      "title": "Usage and diagnostics",
+      "body": "We keep anonymous totals for 90 days without saving individual events, source code or filenames. Diagnostic logs exclude request bodies and are kept for seven days.",
+      "items": [
+        {
+          "title": "Browser storage",
+          "body": "Usage counting does not write to your device. Paid sign-in uses necessary session storage, which signing out clears."
+        }
+      ]
+    },
+    {
+      "id": "account",
+      "title": "Accounts and payments",
+      "body": "We use your account email for paid sign-in and plan access and delete it within 30 days of account closure. Our hosted checkout provider handles card details; we do not collect card numbers.",
+      "items": [
+        {
+          "title": "Transaction records",
+          "body": "We retain payment references only as long as needed for applicable recordkeeping and dispute obligations."
+        }
+      ]
+    },
+    {
+      "id": "requests",
+      "title": "Privacy requests",
+      "body": "Code2video is an independent site run by its owner. Use the [contact form](/contact/) to request access, correction or deletion, or [return to the clip maker](/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Privacy",
+        "url": "https://site.example/privacy/",
+        "author": {
+          "@type": "Organization",
+          "name": "Code2video"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Code2video"
+        }
+      }
+    ]
+  }
+}

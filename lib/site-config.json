@@ -1,0 +1,722 @@
+{
+  "title": "Code2video — Turn Code into Video",
+  "description": "Turn a code snippet into a playable tutorial clip in your browser. Preview and download a clean clip without signing in.",
+  "brandName": "Code2video",
+  "domain": "code2video.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Code2video — Free Code to Video Maker",
+      "description": "Make a free tutorial clip from a code snippet with Code2video. Preview the animation and download a silent video without an account.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Make a clip",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "b40abdd5ac51a6573bc3fee0e8f8972e6106d8ce84d26ce9fc2dad4d9e41b453",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:3c997b187d8534509b926436ff8bf0eb0456233251a688739b64d30b9749dd46",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Code2video Privacy",
+      "description": "See what stays in your browser and how Code2video handles usage counts, account details and payment records.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9173bebe2d1476d1bcfe056c6b018a74c09e912fb5a6208fd972a3a5e24e1a01",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d0a4a466fcc301fdd1d04fd7b6074fb0450f3c4b8ed270bee164750c1e5f8602",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Code2video Pricing — Free, Creator and Studio",
+      "description": "Compare Code2video pricing for occasional code clips, regular tutorial revisions and batch exports.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "87af3a4b705a6f3c36cd7c08cb118c635f51ca34c69ee167c6fcaad862d08d50",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:bbec34ce6875bcfa8a074d5e552920ebca15860a34842f4c734e8316aa5b36e3",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Code2video",
+      "description": "Write about a code clip, subscription charge or privacy request.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact Code2video",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f58a150c1e9f6b47c03efb6f2563cacbbb20b2c630fcc41fbe7a706e67bb3f45",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:994a02d373d64570928d205b5f94a4846a78558a50d02bf7b57d3b74314500b7",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Code2video Terms of Use",
+      "description": "Read the rules for using the clip maker, subscriptions and preorders.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Code2video Terms of Use",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "15bb87202decdfe51eb2a370184dd7c3bf788086d57dbcac057a0068edd301a4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:adbeaee9513468c0d7c949d9808dc3c1c97fdc0449ef7a4bea8a6abc78c75a2e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Code2video Refund Policy",
+      "description": "Find out how to request a refund for a Code2video payment.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Code2video Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "96c26cf6c61d7a7cfe8df5077b3a43ee0a5205da42aa05353d93f9441ca3c772",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:731f10206fe3f04ae9b87a208814c967d936f035c3718237a580ca91873ecd76",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-08"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Make a clip",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#f9dc83",
+    "surface": "#fffdf7",
+    "text": "#242b29",
+    "accent": "#284d41",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "responsive",
+    "motionMotifs": [],
+    "typeScale": 1.42,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1248,
+    "colors": {
+      "background": "#f9dc83",
+      "surface": "#fffdf7",
+      "text": "#242b29",
+      "accent": "#284d41",
+      "secondary": "#dbe8df",
+      "gradient": {
+        "angle": 150,
+        "from": "#e0cb7b",
+        "to": "#bab16f"
+      },
+      "font": "'Albert Sans', sans-serif",
+      "headingFont": "'Albert Sans', sans-serif"
+    },
+    "variantDefaults": {},
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1.1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The revision becomes the clip",
+      "lede": "Paste your revised code to preview and download a playable tutorial clip."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "tool",
+          "variant": "源稿随输入分栏，片帧在末行停住",
+          "capability": "make-clip"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "how-it-works",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "source": "how-it-works",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "steps",
+          "source": "example"
+        },
+        {
+          "type": "prose",
+          "source": "compatibility"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "actions",
+          "source": "back-to-tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "trust"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "站内实际消息表单与发送状态"
+          },
+          {
+            "type": "prose",
+            "source": "clip-help"
+          },
+          {
+            "type": "prose",
+            "source": "account-help"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "local"
+          },
+          {
+            "type": "prose",
+            "source": "counts"
+          },
+          {
+            "type": "prose",
+            "source": "account"
+          },
+          {
+            "type": "prose",
+            "source": "requests"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "use"
+          },
+          {
+            "type": "prose",
+            "source": "service"
+          },
+          {
+            "type": "prose",
+            "source": "subscription"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "preorders"
+          },
+          {
+            "type": "prose",
+            "source": "cancellation"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "源稿随输入分栏，片帧在末行停住",
+            "capability": "make-clip"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "steps",
+                "source": "how-it-works",
+                "span": 7
+              },
+              {
+                "type": "media",
+                "source": "how-it-works",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "source": "example"
+          },
+          {
+            "type": "prose",
+            "source": "compatibility"
+          },
+          {
+            "type": "faq"
+          },
+          {
+            "type": "actions",
+            "source": "back-to-tool"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "make-clip",
+      "title": "Create video",
+      "jtbd": "Turn pasted source code into a readable animated preview and downloadable silent MP4 or WebM clip in the browser, preserving indentation, wrapped long lines, and the final line without executing or uploading the code.",
+      "inputs": [
+        {
+          "id": "source",
+          "kind": "text",
+          "label": "Paste your code",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Download video",
+        "description": "A playable local file with a Download video link and the delivered format."
+      },
+      "acceptance": [
+        {
+          "id": "revised-multiplier",
+          "given": {
+            "source": "const numbers = [1, 4, 9, 16];\nconst mapped = numbers.map((value) => {\n  return value * 3;\n});\nconsole.log(mapped);"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Download video"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Code stays in this browser; only account, checkout and entitlement checks use the server."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Turn pasted source code into a readable animated preview and downloadable silent MP4 or WebM clip in the browser, preserving indentation, wrapped long lines, and the final line without executing or uploading the code."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "f4927746fa32acf2023b740f5eed51ce5d8fcd679cac5a453ec75e7cfa255331",
+  "assetPlan": [
+    {
+      "path": "/images/entities/exports-per-month.svg",
+      "subject": "Exports per month",
+      "purpose": "",
+      "alt": "Exports per month",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Exports per month",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/maximum-clip-length.svg",
+      "subject": "Maximum clip length",
+      "purpose": "",
+      "alt": "Maximum clip length",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Maximum clip length",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/maximum-resolution.svg",
+      "subject": "Maximum resolution",
+      "purpose": "",
+      "alt": "Maximum resolution",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Maximum resolution",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/maximum-frame-rate.svg",
+      "subject": "Maximum frame rate",
+      "purpose": "",
+      "alt": "Maximum frame rate",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Maximum frame rate",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/clips-per-export.svg",
+      "subject": "Clips per export",
+      "purpose": "",
+      "alt": "Clips per export",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Clips per export",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/local-presets.svg",
+      "subject": "Local presets",
+      "purpose": "",
+      "alt": "Local presets",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Local presets",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#F9DC83;--surface:#FFFDF7;--text:#242B29;--accent:#284D41;--secondary:#DBE8DF}*{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--text);font:18px/1.55 'Albert Sans',sans-serif}.container{width:min(1248px,calc(100% - 32px));margin-inline:auto}h1,h2,h3,.lead{text-wrap:balance}h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.045em;line-height:1.04}p,li{text-wrap:pretty}p{max-width:80ch}.tool{background:var(--surface);padding:clamp(16px,3vw,32px);border-radius:14px}button{border:0;padding:0 24px;min-height:48px;border-radius:6px;background:var(--accent);color:white;font:inherit}button:hover{background:#1c3f34}button:active{background:#102e24;transform:translateY(2px)}button:disabled,button[aria-disabled=true]{background:#c5d4ca;color:#34423a}:focus-visible{outline:3px solid #126551;outline-offset:3px}textarea,select,input{border:2px solid #67766c;border-radius:6px;padding:12px;font:inherit}textarea{font-family:monospace;resize:vertical;width:100%}section+section{margin-top:64px}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "make-clip"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Clip maker",
+      "links": [
+        {
+          "label": "Make a clip",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Code2video is an independent site run by its owner."
+}

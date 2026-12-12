@@ -1,0 +1,24 @@
+{
+  "title": "Contact Code2video",
+  "description": "Write about a code clip, subscription charge or privacy request.",
+  "h1": "Contact",
+  "heroText": "Use the form to send a message to the owner of Code2video.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "clip-help",
+      "title": "Clip and export help",
+      "body": "Tell us your browser, device and file format, what you expected to see, and where playback or layout went wrong. Describe the snippet’s layout without sending your source code or secrets."
+    },
+    {
+      "id": "account-help",
+      "title": "Billing and privacy",
+      "body": "For a charge, include the account email and receipt reference, not card details. For a privacy request, tell us what you want to access, correct or delete."
+    },
+    {
+      "id": "scope",
+      "title": "What we can help with",
+      "body": "We can look into how a clip is made here, but we cannot debug your program or troubleshoot a third-party lesson player."
+    }
+  ]
+}

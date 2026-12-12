@@ -1,0 +1,140 @@
+{
+  "title": "Code2video — Free Code to Video Maker",
+  "description": "Make a free tutorial clip from a code snippet with Code2video. Preview the animation and download a silent video without an account.",
+  "h1": "Code2video: Make a clip from code",
+  "heroText": "Paste a code snippet into Code2video to download a playable tutorial clip. The free download has no watermark and needs no account. Skip the screen recording when only the code has changed.",
+  "ctas": [
+    {
+      "label": "Make a clip",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "Check the code on screen",
+      "body": "The video preview treats your source as text, not a program to run. For details about local processing, see [how your code is handled](/privacy/).",
+      "steps": [
+        {
+          "title": "Paste the relevant block",
+          "body": "Include enough surrounding code to show where the change belongs. A function signature or enclosing block can give readers the context they would otherwise get from the editor during a live lesson."
+        },
+        {
+          "title": "Inspect the animation",
+          "body": "Look at indentation alongside line wrapping. A long statement should continue on the next visual line without looking like a separate statement; nested lines should still be easy to distinguish from the code around them."
+        },
+        {
+          "title": "Check the last line",
+          "body": "Watch through to the end to make sure a closing brace or final return statement is visible. If the language is unclear, use the text as shown rather than relying on syntax highlighting to signal meaning."
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "title": "Replace a lesson clip",
+      "body": "Take the doubling example from [MDN’s guide to Array.map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map). To revise the lesson to show tripling instead, change the multiplier from 2 to 3.",
+      "steps": [
+        {
+          "title": "Export the revision",
+          "body": "Keep the final console.log line so the lesson still shows how to inspect the mapped array. Update any expected values in a comment so the old result does not appear in the new animation."
+        },
+        {
+          "title": "Play the actual download",
+          "body": "Open the new file in the player your lesson uses. Check that the multiplier is the revised one before swapping the file in the lesson, and check nearby captions for references to doubling."
+        }
+      ]
+    },
+    {
+      "id": "compatibility",
+      "title": "Video export and compatibility",
+      "body": "Free clips run up to 30 seconds at 720p and 30 fps. See [pricing for longer or sharper exports](/pricing/).",
+      "items": [
+        {
+          "title": "Check the delivered format",
+          "body": "The file is silent MP4 or WebM, depending on browser compatibility. Check the extension before adding it to your lesson; a player or editor that accepts one format may not accept the other."
+        },
+        {
+          "title": "If export fails",
+          "body": "Even a supported format can fail when the device runs short of resources, as [MDN’s browser recording documentation](https://developer.mozilla.org/en-US/docs/Web/API/MediaRecorder/isTypeSupported_static) explains. Your draft stays in place; try a smaller excerpt or another browser."
+        },
+        {
+          "title": "Allow time to finish",
+          "body": "Wait for the download to be ready before leaving the page. Export time depends on your device, so a preview that plays smoothly does not tell you how long encoding will take."
+        }
+      ]
+    },
+    {
+      "id": "back-to-tool",
+      "title": "Make your next clip",
+      "body": "Start with the code you want your readers to see."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will the clip show what my program prints?",
+      "answer": "No. The clip shows the snippet itself, not the output it would produce. If a lesson also needs a terminal result, show that separately."
+    },
+    {
+      "question": "Can I use the clip in a lesson with narration?",
+      "answer": "Yes. Add the clip to your lesson editor and record the narration there. If you are replacing an existing clip, check the surrounding audio cues against the new timing."
+    },
+    {
+      "question": "What should I leave out of a tutorial snippet?",
+      "answer": "Remove passwords, private URLs and any code you do not have permission to publish. Check comments too: they are part of what readers will see."
+    },
+    {
+      "question": "Can I edit my source from the downloaded file?",
+      "answer": "No. The download is a video, not an editable source file. Keep the original snippet separately so you have something to revise for the next lesson update."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Code2video",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will the clip show what my program prints?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The clip shows the snippet itself, not the output it would produce. If a lesson also needs a terminal result, show that separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the clip in a lesson with narration?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Add the clip to your lesson editor and record the narration there. If you are replacing an existing clip, check the surrounding audio cues against the new timing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I leave out of a tutorial snippet?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Remove passwords, private URLs and any code you do not have permission to publish. Check comments too: they are part of what readers will see."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I edit my source from the downloaded file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The download is a video, not an editable source file. Keep the original snippet separately so you have something to revise for the next lesson update."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

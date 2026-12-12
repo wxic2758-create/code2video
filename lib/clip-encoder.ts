@@ -1,0 +1,11 @@
+/** Render text only; source is never evaluated or sent to a service. */
+export async function encodeClip(source:string, progress:(n:number)=>void){
+ const canvas=document.createElement('canvas');canvas.width=1280;canvas.height=720;
+ const g=canvas.getContext('2d'); if(!g)throw Error('canvas');
+ const rows=source.replace(/\r\n?/g,'\n').replace(/\t/g,'    ').split('\n').flatMap(line=>{const chars=Array.from(line),out:string[]=[];for(let i=0;i<chars.length;i+=58)out.push(chars.slice(i,i+58).join(''));return out.length?out:['']});
+ const duration=Math.min(30000,Math.max(2400,rows.length*340+1000));
+ const draw=(time:number)=>{const end=Math.min(rows.length,1+Math.floor(time/(duration-800)*rows.length));const start=Math.max(0,end-14);g.fillStyle='#102e24';g.fillRect(0,0,1280,720);g.font='30px monospace';for(let i=start;i<end;i++){g.fillStyle=i===end-1?'#f9dc83':'#dbe8df';g.fillText(rows[i],56,68+44*(i-start),1168)}};
+ draw(0);const type=['video/mp4','video/webm;codecs=vp9','video/webm;codecs=vp8','video/webm'].find(x=>MediaRecorder.isTypeSupported(x));if(!type)throw Error('codec');const stream=canvas.captureStream(30);try{const rec=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:3500000});const parts:Blob[]=[];rec.ondataavailable=e=>{if(e.data.size)parts.push(e.data)};
+ const blob=await new Promise<Blob>((resolve,reject)=>{let timer:ReturnType<typeof setInterval>;rec.onerror=()=>{clearInterval(timer);reject(Error('encode'))};rec.onstop=()=>resolve(new Blob(parts,{type:rec.mimeType}));rec.start();const begin=performance.now();timer=setInterval(()=>{const t=performance.now()-begin;draw(t);progress(Math.min(99,Math.floor(t/duration*100)));if(t>=duration){clearInterval(timer);rec.stop()}},1000/30)});
+ const url=URL.createObjectURL(blob);const probe=document.createElement('video');try{await new Promise<void>((ok,no)=>{const timer=setTimeout(()=>no(Error('decode timeout')),8000);probe.onloadeddata=()=>{clearTimeout(timer);probe.videoWidth===1280?ok():no(Error('dimensions'))};probe.onerror=()=>{clearTimeout(timer);no(Error('decode'))};probe.muted=true;probe.preload='auto';probe.src=url});return {url,format:type.includes('mp4')?'mp4':'webm',duration}}catch(e){URL.revokeObjectURL(url);throw e}finally{probe.removeAttribute('src');probe.load()}
+ }finally{stream.getTracks().forEach(t=>t.stop())}}

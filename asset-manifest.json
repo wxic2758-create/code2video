@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/entities/exports-per-month.svg",
+    "/images/entities/maximum-clip-length.svg",
+    "/images/entities/maximum-resolution.svg",
+    "/images/entities/maximum-frame-rate.svg",
+    "/images/entities/clips-per-export.svg",
+    "/images/entities/local-presets.svg"
+  ],
+  "missing": []
+}

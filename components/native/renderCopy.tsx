@@ -1,0 +1,1 @@
+export function renderCopy(text:string){return text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).map((part,i)=>{const m=part.match(/^\[([^\]]+)\]\(([/#][^)]*|https?:\/\/[^)]+)\)$/);return m?<a key={i} href={m[2]}>{m[1]}</a>:part.startsWith('**')?<strong key={i}>{part.slice(2,-2)}</strong>:part})}

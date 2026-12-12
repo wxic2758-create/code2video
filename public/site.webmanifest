@@ -1,0 +1,16 @@
+{
+  "name": "Code2video",
+  "short_name": "Code2video",
+  "description": "Turn a code snippet into a playable tutorial clip in your browser. Preview and download a clean clip without signing in.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f9dc83",
+  "theme_color": "#f9dc83",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
