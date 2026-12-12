@@ -61,3 +61,12 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-7ba7cc06-075-code2video.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "code2video-preview"
+database_id = "2e184a70-a35f-4282-ab98-53ee1fa4e670"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "code2video-production"
+database_id = "77b6158f-c2ae-41da-a544-19e6da9b3ffa"
