@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "clip-help",
-      "title": "Clip and export help",
-      "body": "Tell us your browser, device and file format, what you expected to see, and where playback or layout went wrong. Describe the snippet’s layout without sending your source code or secrets."
+      "title": "Help with a clip",
+      "body": "Name your device and browser. Did the problem appear in the final frame, during encoding or in the downloaded video? Include the file extension if you have it. Describe indentation or missing lines without pasting private code."
     },
     {
       "id": "account-help",
       "title": "Billing and privacy",
-      "body": "For a charge, include the account email and receipt reference, not card details. For a privacy request, tell us what you want to access, correct or delete."
+      "body": "For a charge, send the receipt reference and account email, never card details. Tell us which information you want to access, correct or delete for a privacy request."
     },
     {
       "id": "scope",
-      "title": "What we can help with",
-      "body": "We can look into how a clip is made here, but we cannot debug your program or troubleshoot a third-party lesson player."
+      "title": "What we can check",
+      "body": "We can investigate how Code2video draws and exports your snippet. We cannot debug the program or fix another site’s lesson player."
     }
   ]
 }

@@ -12,23 +12,23 @@
       "items": [
         {
           "title": "Free",
-          "body": "$0 · No billing. For occasional shares. Download a clean code clip without signing in."
+          "body": "$0 with no billing. Turn one snippet into a silent 720p video. Download without a watermark or an account."
         },
         {
           "title": "Creator",
-          "body": "Recommended for regular revisions. Keep small code text sharp and reuse your layout. $5 for your first month for new customers; then $6/month."
+          "body": "$5 for the first month for new customers, then $6/month. Recommended for regular revisions. Reuse a layout and keep text sharp at 1080p."
         },
         {
           "title": "Creator",
-          "body": "For authors who revise lessons year-round. $5/month equivalent, billed $60 yearly. Save 17% against the regular monthly price. Renews at $60/year."
+          "body": "$5/month equivalent, billed and renewed at $60/year. Save 17% against regular monthly billing. Recommended for regular revisions with saved layouts at 1080p."
         },
         {
           "title": "Studio",
-          "body": "Refresh a whole set of lesson clips together, with smoother motion. $10.80/month, billed and renewed monthly."
+          "body": "$10.80/month, billed and renewed monthly. Update up to ten lesson clips in one export, with smoother motion at up to 60 fps."
         },
         {
           "title": "Studio",
-          "body": "For authors updating several lessons throughout the year. $9/month equivalent, billed $108 yearly. Save 17% against the monthly price. Renews at $108/year."
+          "body": "$9/month equivalent, billed and renewed at $108/year. Save 17% against monthly billing. Update up to ten lesson clips together at up to 60 fps."
         }
       ]
     },
@@ -99,25 +99,25 @@
     {
       "id": "trust",
       "title": "Payment and privacy",
-      "body": "Hosted checkout. [See what stays on your device](/privacy/)."
+      "body": "Only Free is available today. It uses your browser to make the video. [See what stays on your device](/privacy/)."
     }
   ],
   "faq": [
     {
-      "question": "What will I pay at checkout?",
-      "answer": "Prices are in US dollars. Checkout shows the total including any applicable tax before you pay. The Creator first-month offer applies once per new customer; cancelling does not restore it."
+      "question": "How will the first month work?",
+      "answer": "New Creator subscribers on monthly billing will get the introductory price once. Cancelling does not restore it. Hosted checkout will show the total in US dollars, including applicable tax, before you pay."
     },
     {
-      "question": "When do exports reset?",
-      "answer": "Paid allowances reset monthly and unused exports do not roll over. Monthly plans reset on renewal. Yearly plans reset on the equivalent day each month, or the last day of a shorter month."
+      "question": "When will paid exports reset?",
+      "answer": "Allowances reset monthly without rollover. Monthly plans reset at renewal. Yearly plans reset on the same date each month, or the last day of a shorter month."
     },
     {
-      "question": "When does cancellation take effect?",
-      "answer": "Cancelling stops the next renewal. Your paid access continues until your current billing period ends."
+      "question": "What will happen if I cancel?",
+      "answer": "Cancellation stops the next renewal. You keep access through the end of the billing period you paid for."
     },
     {
       "question": "How do I request a refund?",
-      "answer": "See the [refund policy](/refund/) for how to request a refund and what happens if a preorder cannot be delivered."
+      "answer": "Read the [refund policy](/refund/) and use the contact form with your receipt reference and account email. Do not include payment card details."
     }
   ],
   "schema": {

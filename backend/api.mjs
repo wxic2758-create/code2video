@@ -26,7 +26,7 @@ async function contact(request,db,data) {
   return json({ok:true});
 }
 const names = new Set(['page_view','task_start','task_complete','task_error','price_view','cta_click','paywall_shown','download','tool_view','tool_start','tool_complete','tool_error','export','share','first_paid_use']);
-const keys = new Set(['tool','operation','capability','reason','error','format','duration','duration_ms','ms','retry','probe','plan','product','tier','moment','where','offer','variant','experiment','source','action','mode','state','elapsed_ms','success','code']);
+const keys = new Set(['tool','operation','capability','reason','error','format','duration','duration_ms','ms','retry','probe','plan','product','tier','moment','where','offer','variant','experiment','experiment_id','variant_id','plan_id','offer_id','entrance','utm_source','referrer','action','mode','state','elapsed_ms','success','code']);
 async function events(db,{name,path,props}) {
   if(!names.has(name)||typeof path!=='string'||!/^\/(?:[a-z0-9-]+\/)*$/.test(path)||path.length>150) return fail(400,'invalid_request');
   // Aggregate collection only. No query, session, order or attempt identifiers.

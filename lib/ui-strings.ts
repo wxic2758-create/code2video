@@ -16,8 +16,14 @@
 // The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
-const primary = {monthly:'Monthly billing — switch to yearly',yearly:'Yearly billing — switch to monthly', email:"Reply email", message:"Message", send:"Send message", sending:"Sending…", sent:"Your message was received.", sendFail:"Your message was not sent. Check your connection and try again.", refundRequest:"Request a refund", clipMaker:"Code to video maker",
-  previous: 'Previous clip', restore: 'Restore code from previous clip', source: 'Paste your code', empty: 'Add code to start', create: 'Create video', working: 'Encoding video', preview: 'Frame preview', download: 'Download video', failed: 'This browser could not encode a playable file. Your code is still here. Try a current version of Chrome or Safari.', skip: 'Skip to content', menu: 'Menu', brand: 'Code2video', local: 'Your code stays in this browser.', placeholder: 'Paste the snippet for your lesson…',
+const primary = {questions:'Frequently asked questions', monthly:'Monthly billing — switch to yearly',yearly:'Yearly billing — switch to monthly', email:"Reply email", message:"Message", send:"Send message", sending:"Sending…", sent:"Your message was received.", sendFail:"Your message was not sent. Check your connection and try again.", refundRequest:"Request a refund", clipMaker:"Code to video maker",
+  tryExample: 'Try an example', exampleCredit: 'Array.map by MDN contributors (CC0)',
+  exampleCode: `const numbers = [1, 4, 9, 16];
+const doubled = numbers.map(n => n * 2);
+
+console.log(doubled);
+// [2, 8, 18, 32]`,
+  previous: 'Previous clip', restore: 'Restore code from previous clip', source: 'Paste your code', empty: 'Add code to start', create: 'Create video', working: 'Encoding video', preview: 'Final frame', checking: 'Checking playback', result: 'Video preview', previousDownload: 'Download previous clip', missing: 'Paste at least one line of code to create your video.', download: 'Download video', failed: 'This browser could not encode a playable file. Your code is still here. Try a current version of Chrome or Safari.', skip: 'Skip to content', menu: 'Menu', brand: 'Code2video', local: 'Your code stays in this browser.', placeholder: 'Paste the snippet for your lesson…',
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
 } satisfies Record<string, string>;
 
